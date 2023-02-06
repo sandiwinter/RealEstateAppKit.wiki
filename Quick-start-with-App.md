@@ -29,6 +29,49 @@ Also many videos exists about Flutter installation, my favorite:
 
 https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/
 
+## Configure Windows Development Environment
+
+Install Windows Studio Code if you still didn't:
+
+[Visual Studio Code](https://code.visualstudio.com/Download)
+
+Install Flutter Extension in Visual Studio Code:
+
+![image](https://user-images.githubusercontent.com/2854469/217098470-4536f044-c517-48e8-8688-4d265c3dcb7d.png)
+
+Install Material Icon Theme
+
+![image](https://user-images.githubusercontent.com/2854469/217098619-3e4a78b3-9a80-4008-b2da-d9382bae33b7.png)
+
+## How to run app?
+
+Run Simulator from Android Studio or
+
+Connect your phone via USB, also on phone enable developer mode (check on youtube about your phone)
+
+run command for debugging mode:
+
+`flutter run --no-sound-null-safety`
+
+command for release mode:
+
+`flutter run --no-sound-null-safety --release`
+
+command to build package for submission on Google Play:
+
+`flutter build appbundle --no-sound-null-safety`
+
+- for this you also need to  generate key, please follow instructions for release
+
+other useful commands:
+
+`flutter packages get`
+
+`flutter clean`
+
+
+
+
 
 
 
