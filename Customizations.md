@@ -13,9 +13,9 @@ This is standard code structure in Flutter, so all source code is inside lib fol
 
 ## Colors
 
-## Configuration Class
-
 ![image](https://user-images.githubusercontent.com/2854469/217093579-7663d007-dcf9-4730-a98d-84de200dbdf5.png)
+
+## Configuration Class
 
 ![image](https://user-images.githubusercontent.com/2854469/217093480-c2046a4e-4c01-4af6-8d42-d0f778f026e5.png)
 
