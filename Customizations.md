@@ -19,6 +19,10 @@ This is standard code structure in Flutter, so all source code is inside lib fol
 
 ![image](https://user-images.githubusercontent.com/2854469/217093480-c2046a4e-4c01-4af6-8d42-d0f778f026e5.png)
 
+## Icons / Images / Markers
+
+![image](https://user-images.githubusercontent.com/2854469/217093884-8704d71d-0e22-48e7-b9b0-f3fba3fee2dc.png)
+
 ## Where to Learn Flutter and Dart?
 
 If you are not familiar with Flutter, we strongly recommend to take some Course, there are many available on YouTube, Udemy and other places.
