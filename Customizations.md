@@ -4,17 +4,12 @@
 
 This is standard code structure in Flutter, so all source code is inside lib folder
 
-helpers - helper functions
-
-models - data models / classes
-
-providers - data repositories and http requests methods to communicate with API
-
-screens - App Screens
-
-sections - Larger Sections for Screens
-
-widgets - Reusable or Larger App widgets
+* helpers - helper functions
+* models - data models / classes
+* providers - data repositories and http requests methods to communicate with API
+* screens - App Screens
+* sections - Larger Sections for Screens
+* widgets - Reusable or Larger App widgets
 
 ## Where to Learn Flutter and Dart?
 
