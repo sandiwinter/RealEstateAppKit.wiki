@@ -18,7 +18,7 @@ That's most important parts, of course you can also check a bit other details in
 
 ## Where to learn how to publish/release app?
 
-There are many tutorials on YouTube, Uuemy and other places, my favorite:
+There are many tutorials on YouTube, Udemy and other places, my favorite:
 
 https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/
 
