@@ -9,7 +9,7 @@ Install wanted official theme like NexProperty or other from here:
 
 https://wordpress.org/themes/author/listingthemes/
 
-Install plugins received in package named:
+**Install plugins received in package named:**
 
 * wdk-api
 * wdk-favorites
