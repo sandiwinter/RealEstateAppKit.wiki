@@ -14,6 +14,8 @@ Change domain / package name to yours wanted:
 
 ![image](https://user-images.githubusercontent.com/2854469/217095467-b4e80734-01b8-467a-9831-f235b85a642d.png)
 
+That's most important parts, of course you can also check a bit other details in this files and change by your needs
+
 ## Where to learn how to publish/release app?
 
 There are many tutorials on YouTube, Uuemy and other places, my favorite:
