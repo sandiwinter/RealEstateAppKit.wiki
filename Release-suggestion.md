@@ -1,6 +1,22 @@
+## Some changes needed in code
+
+Change name and description, eventually also version
+
+![image](https://user-images.githubusercontent.com/2854469/217094574-bc56b383-fe08-42f3-9e13-e94c76b8fd9a.png)
+
+Change API keys on Android and iOS version:
+
+![image](https://user-images.githubusercontent.com/2854469/217094831-25fc377f-a86c-4e9a-86ab-cabbcc2d2262.png)
+
+![image](https://user-images.githubusercontent.com/2854469/217095045-dbda0030-19d7-4966-b48a-deb55763b212.png)
+
+Change domain / package name to yours wanted:
+
+![image](https://user-images.githubusercontent.com/2854469/217095467-b4e80734-01b8-467a-9831-f235b85a642d.png)
+
 ## Where to learn how to publish/release app?
 
-There are many tutorials on YouTube, Udemy and other places, my favorite:
+There are many tutorials on YouTube, Uuemy and other places, my favorite:
 
 https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/
 
