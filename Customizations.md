@@ -11,6 +11,14 @@ This is standard code structure in Flutter, so all source code is inside lib fol
 * sections - Larger Sections for Screens
 * widgets - Reusable or Larger App widgets
 
+## Colors
+
+## Configuration Class
+
+![image](https://user-images.githubusercontent.com/2854469/217093579-7663d007-dcf9-4730-a98d-84de200dbdf5.png)
+
+![image](https://user-images.githubusercontent.com/2854469/217093480-c2046a4e-4c01-4af6-8d42-d0f778f026e5.png)
+
 ## Where to Learn Flutter and Dart?
 
 If you are not familiar with Flutter, we strongly recommend to take some Course, there are many available on YouTube, Udemy and other places.
