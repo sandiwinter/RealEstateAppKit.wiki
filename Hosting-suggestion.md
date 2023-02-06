@@ -19,3 +19,7 @@ Link to hosting: https://tinyurl.com/a2hosting-wdk
 If you decide for any hosting important part is to NOT get WP managed hosting because those coming with many limitations, preinstalled plugins which sometimes causing compatibility issues and you don't have control on your WP installation.
 
 Get some standard CPanel Shared Hosting Package and then you have full control on your WordPress or other PHP Script Installation
+
+Example:
+
+![image](https://user-images.githubusercontent.com/2854469/217091476-7d41c893-7a9d-47bb-a15f-09b1c555023a.png)
