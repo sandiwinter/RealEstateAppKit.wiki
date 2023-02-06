@@ -18,6 +18,10 @@ That's most important parts, of course you can also check a bit other details in
 
 ## Where to learn how to publish/release app?
 
+Official Guide for Android: https://docs.flutter.dev/deployment/android
+
+Official Guide for iOS: https://docs.flutter.dev/deployment/ios
+
 There are many tutorials on YouTube, Udemy and other places, my favorite:
 
 https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/
