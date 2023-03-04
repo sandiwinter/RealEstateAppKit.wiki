@@ -2,6 +2,21 @@
 
 **Install php api received in package folder script_api on your server**
 
+PHP 7.4 is required for API
+
+We suggest to make ci4_api folder inside your script root like:
+
+![image](https://user-images.githubusercontent.com/2854469/222907013-fab4af40-b44a-4ed2-8a5f-746790a37518.png)
+
+and extract all files into this folder
+
+in .env file you will found main configuration:
+
+Enter your api public folder url here
+
+![image](https://user-images.githubusercontent.com/2854469/222907079-4fe02a69-c4f3-4a02-8494-1cfd75cd35e1.png)
+
+
 
 ## WordPress API
 
