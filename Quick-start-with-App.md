@@ -51,7 +51,24 @@ Connect your phone via USB, also on phone enable developer mode (check on youtub
 
 Configuration for app API can be entered in lib\config.dart
 
-You can found example configuration for wdk api in file: lib\config.wdk.dart so just copy and change domain to yours
+You can found example configuration for wdk api in file: lib\config.wdk.dart so just copy into lib\config.dart and change domain to yours
+
+Also you can found example configuration for script api in file: lib\config.script.dart so just copy into lib\config.dart and change domain to yours
+
+![image](https://user-images.githubusercontent.com/2854469/222906868-27467373-aa53-4bd4-abdd-7930c6f276cc.png)
+
+Enter your google maps api keys in:
+
+android\app\src\main\AndroidManifest.xml
+
+![image](https://user-images.githubusercontent.com/2854469/222906815-c60ff2b7-8bf0-4291-869f-712cffb11311.png)
+
+and
+
+ios\Runner\AppDelegate.swift
+
+![image](https://user-images.githubusercontent.com/2854469/222906837-223775ec-5618-4d56-bcef-32b9b9dc561e.png)
+
 
 run command for debugging mode:
 
