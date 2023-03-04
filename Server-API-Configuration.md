@@ -36,7 +36,7 @@ Install wanted official theme like NexProperty or other from here:
 
 https://wordpress.org/themes/nexproperty/
 
-**Install plugins received in theme and package folder wp_plugins_api named:**
+**Install plugins received in theme and from package folder wp_plugins_api named:**
 
 * wdk-api
 * wdk-favorites
