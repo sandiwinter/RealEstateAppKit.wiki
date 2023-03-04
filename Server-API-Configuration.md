@@ -34,9 +34,9 @@ in web portal you will found encryption key in application\config\config.php
 
 Install wanted official theme like NexProperty or other from here:
 
-https://wordpress.org/themes/author/listingthemes/
+https://wordpress.org/themes/nexproperty/
 
-**Install plugins received in package folder wp_plugins_api named:**
+**Install plugins received in theme and package folder wp_plugins_api named:**
 
 * wdk-api
 * wdk-favorites
