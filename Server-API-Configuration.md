@@ -1,6 +1,6 @@
 ## Real Estate Agency Script API
 
-
+**Install php api received in package folder script_api on your server**
 
 
 ## WordPress API
@@ -9,7 +9,7 @@ Install wanted official theme like NexProperty or other from here:
 
 https://wordpress.org/themes/author/listingthemes/
 
-**Install plugins received in package named:**
+**Install plugins received in package folder wp_plugins_api named:**
 
 * wdk-api
 * wdk-favorites
