@@ -49,6 +49,10 @@ Run Simulator from Android Studio or
 
 Connect your phone via USB, also on phone enable developer mode (check on youtube about your phone)
 
+Configuration for app API can be entered in lib\config.dart
+
+You can found example configuration for wdk api in file: lib\config.wdk.dart so just copy and change domain to yours
+
 run command for debugging mode:
 
 `flutter run --no-sound-null-safety`
