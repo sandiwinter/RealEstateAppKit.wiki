@@ -16,7 +16,19 @@ Enter your api public folder url here
 
 ![image](https://user-images.githubusercontent.com/2854469/222907079-4fe02a69-c4f3-4a02-8494-1cfd75cd35e1.png)
 
+Enter database configuration, same as using for script web portal, because app will connect to this portal:
 
+![image](https://user-images.githubusercontent.com/2854469/222907099-a857001f-3e6f-4a8f-be7e-8c9c99f0ec09.png)
+
+Also change this values to yours:
+
+![image](https://user-images.githubusercontent.com/2854469/222907158-cd69ede9-e315-4526-8c6c-41618503b0cb.png)
+
+encryption_key must be same as in your app configuration, otherwise logins will not work with same passwords
+
+in web portal you will found encryption key in application\config\config.php
+
+![image](https://user-images.githubusercontent.com/2854469/222907248-d151db04-cafa-46f8-8870-638839a88dc3.png)
 
 ## WordPress API
 
