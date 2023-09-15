@@ -90,19 +90,6 @@ other useful commands:
 
 `flutter clean`
 
-## Generate icons
-
-copy your icons 640x640 png into assets\icon
-
-![image](https://github.com/sandiwinter/RealEstateAppKit/assets/2854469/d9cc41cf-684a-432a-bf0f-0217e29415f0)
-
-`flutter pub get`
-`flutter pub run flutter_launcher_icons:main`
-
-also replace splash icons for android in:
-
-android\app\src\main\res\drawable
-android\app\src\main\res\drawable-v21
 
 
 
