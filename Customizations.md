@@ -29,7 +29,10 @@ copy your icons 640x640 png into assets\icon
 
 ![image](https://github.com/sandiwinter/RealEstateAppKit/assets/2854469/d9cc41cf-684a-432a-bf0f-0217e29415f0)
 
+Run commands:
+
 `flutter pub get`
+
 `flutter pub run flutter_launcher_icons:main`
 
 also replace splash icons for android in:
