@@ -11,3 +11,5 @@ example for spain is app_es.arb
 Translate this right parts in file:
 
 ![image](https://github.com/sandiwinter/RealEstateAppKit/assets/2854469/3c534330-c09e-4942-9bf8-6b204a8188f9)
+
+automatic translations also possible, tools which we using: https://poeditor.com/
